@@ -1,0 +1,56 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context=".SoundMatchActivity" >
+
+    <ToggleButton
+        android:id="@+id/tglRecord"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:textColor="@android:color/white"
+        android:textOff="Start Recording"
+        android:textOn="Stop Recording"
+        android:textSize="20sp" />
+
+    <ToggleButton
+        android:id="@+id/tglPlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tglRecord"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:textColor="@android:color/white"
+        android:textOff="Play"
+        android:textOn="Stop"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/imgListening"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tglPlay"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/listening_icon"
+        android:visibility="gone" />
+
+    <ToggleButton
+        android:id="@+id/tglService"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:textColor="@android:color/white"
+        android:textOff="@string/start_recognition"
+        android:textOn="@string/stop_recognition"
+        android:textSize="20sp" />
+
+</RelativeLayout>
